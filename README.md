@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Offline-First-Data-Sync/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Offline-First-Data-Sync?style=flat-square&logo=github&color=yellow" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Offline-First-Data-Sync/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Offline-First-Data-Sync?style=flat-square&logo=github&color=yellow" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Offline-First-Data-Sync/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Offline-First-Data-Sync?style=flat-square&logo=github&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Offline-First-Data-Sync/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Offline-First-Data-Sync?style=flat-square&logo=github&color=red" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Offline-First-Data-Sync/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Offline-First-Data-Sync?style=flat-square&color=green" alt="License" /></a>
@@ -34,7 +34,7 @@ The **offline-first data sync market** is estimated at **$2.8–4.2B** (2024) sp
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[RxDB](https://github.com/pubkey/rxdb)** | <a href="https://github.com/pubkey/rxdb/stargazers"><img src="https://img.shields.io/github/stars/pubkey/rxdb?style=social&color=white" alt="RxDB Stars"/></a> | **NoSQL client database** with Sync Engine supporting multiple replication plugins. Client-server sync (checkpoint + revision + conflict handling) + **WebRTC P2P replication** (no master-slave, decentralized conflict handling). Live replications, peer validation, exponential backoff, chunked messages. Best for teams wanting NoSQL client DB with both client-server & P2P sync. |
 | **[WatermelonDB](https://github.com/Nozbe/WatermelonDB)** | <a href="https://github.com/Nozbe/WatermelonDB/stargazers"><img src="https://img.shields.io/github/stars/Nozbe/WatermelonDB?style=social&color=white" alt="WatermelonDB Stars"/></a> | **Reactive database for React Native** with built-in `synchronize()`. Pull/push protocol with consistent snapshot & atomic push. Per-table `created/updated/deleted` arrays, migrations, custom `conflictResolver`, diagnostics, callbacks. Best for React Native apps wanting proven sync protocol with explicit server contract. |
@@ -48,7 +48,7 @@ The **offline-first data sync market** is estimated at **$2.8–4.2B** (2024) sp
 | **[Zero](https://github.com/rocicorp/zero)** | <a href="https://github.com/rocicorp/zero/stargazers"><img src="https://img.shields.io/github/stars/rocicorp/zero?style=social&color=white" alt="Zero Stars"/></a> | **Local-first reactive database sync for TypeScript**. Built on Replicache principles, TypeScript-native. Best for TypeScript teams wanting reactive local-first sync. |
 | **[Flutter Realm Sync](https://github.com/realm/realm-sync)** | <a href="https://github.com/realm/realm-sync/stargazers"><img src="https://img.shields.io/github/stars/realm/realm-sync?style=social&color=white" alt="Flutter Realm Sync Stars"/></a> | **MIT-licensed community successor to Atlas Device Sync**; Socket.IO-powered bidirectional sync with Realm, self-hosted TypeScript server. Best for Flutter developers migrating from Atlas Device Sync. |
 
-> **Sort Order:** By GitHub stars descending (live badges link to each repo's stargazers page)
+> **Sort Order:** By GitHub_Stars descending (live badges link to each repo's stargazers page)
 
 ---
 
